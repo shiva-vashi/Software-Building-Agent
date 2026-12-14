@@ -1,0 +1,20 @@
+{
+  "outputFolder": null,
+  "lessonsLearnedFile": null,
+  "models": {
+    "default": null,
+    "teams": {
+      "requirements": null,
+      "design": null,
+      "dev": null,
+      "qa": null,
+      "ops": null
+    },
+    "personas": {
+      "enthusiast": null,
+      "geek": null,
+      "nerd": null,
+      "pessimist": null
+    }
+  }
+}

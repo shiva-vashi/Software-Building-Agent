@@ -1,0 +1,7 @@
+# Ignore everything in .AgentOutput...
+.AgentOutput/*
+# ...except the shared lessons file
+# !.AgentOutput/lessons-learned.md
+
+# Personal config overrides
+agent-team/config.local.json

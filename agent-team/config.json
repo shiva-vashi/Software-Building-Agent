@@ -1,0 +1,20 @@
+{
+  "outputFolder": ".AgentOutput",
+  "lessonsLearnedFile": ".AgentOutput/lessons-learned.md",
+  "models": {
+    "default": "mai-code-2",
+    "teams": {
+      "requirements": "claude-opus-5.5",
+      "design": "claude-opus-5.5",
+      "dev": "claude-sonnet-5.5",
+      "qa": "hydrafusion",
+      "ops": "mai-code-2"
+    },
+    "personas": {
+      "enthusiast": null,
+      "geek": null,
+      "nerd": null,
+      "pessimist": "claude-opus-5.5"
+    }
+  }
+}
